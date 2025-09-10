@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple-login-form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="login-form.js" defer></script>
+    <link rel="stylesheet" href="login-form.css">
+</head>
+<body>
+    <nav class="navbar bg-dark text-white navbar-expand-lg">
+        <h1>Login Form</h1>
+    </nav>
+
+    <div class="row">
+        <div class="card w-50 mt-4 m-auto">
+            <div class="card-header text-end">
+                <button class="btn btn-success" id="lgn">Login</button>
+            </div>
+
+            <div class="card-body" id="crdbody">
+                <form class="form-control" id="form">
+                <div>
+                        <input type="text" id="uname" placeholder="Enter your UserName" class="form-control mb-3 mt-3">
+                        <input type="password" id="upwd" placeholder="Enter your password" class="form-control mb-3">
+                </div>
+                <div class="text-center mt-3">
+                    <button class="btn btn-primary "  type="submit" id="sbt">Submit</button>
+                </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
